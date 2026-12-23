@@ -1,0 +1,25 @@
+# Dependencies & build outputs
+node_modules/
+web/dist/
+web/.vite/
+*.local
+
+# Go build & runtime artifacts
+/bin/
+/suishi-archive
+*.exe
+*.test
+*.out
+
+# Local secrets & runtime media data
+.env
+.env.*
+!.env.example
+/data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
